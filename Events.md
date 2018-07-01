@@ -8,7 +8,7 @@ After setting up an event (see below), wafflebots posts 2 messages:
 Just like a normal announcement message, however people may sign up by reacting. Easy stuff.<br><br>
 2. The participants list<br>
 ![Participants list](https://i.imgur.com/JZbeln3.png)<br>
-This is where the users that reacted on the announcement are listed. Also contains the event description again.
+This is where the users that reacted on the announcement are listed. Also contains the event description again.<br><br>(Both screenshots feature my amazing [Discord dark theme](https://github.com/hallopiu/betterdiscord-dark-theme).)
 ## Setting up an event
 ### 1. Enabling the module
 Before you get started, enable the event module: `!module on event`
